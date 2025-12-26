@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    padding: 24px 120px;
+    background-color: #2c3e50;
+    display: flex;
+    justify-content: space-between;
+    h1{
+        color: white;
+    }
+    button{
+        border: none;
+        padding: 16px;
+        border-radius: 24px;
+            background-color: #2c3e50;
+        a{
+            text-decoration: none;
+            color:white;
+        }
+    }
+}
+
+header button:hover{
+    background-color: #8d979d;
+}
+
+section{
+    padding: 32px 120px;
+    background-color: #f5f7fa;
+}
+
+h2{
+    color: #114c87;
+    font-size: 32px;
+}
+
+.contener_post{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2%;
+    padding-top: 62x;
+}
+.card_Post{
+    width: 30%;
+    margin-top: 48px;
+    padding: 24px;
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    h3{
+        color: #2c3e50;
+        font-size: 24px;
+    }
+    p{
+        color: #8d979d;
+    }
+    .like{
+    color: rgb(31, 31, 186);
+    }
+    button{
+        background-color: #3a5d81;
+        color: white;
+        border: none;
+        border-radius: 16px;
+        padding: 8px;
+    }
+}
+.card_Post:hover{
+    transform: translateY(-12px);
+    transition: 1s all;
+}
+
+.post-detail-container .post-content{
+    background-color: white;
+    margin-top: 32px;
+    padding: 24px;
+    border-radius: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    h3{
+        font-size: 32px;
+        color: #2c3e50;
+    }
+    p{
+        font-size: 24px;
+        line-height: 40px;
+        color: #8d979d;
+    }
+    .like{
+    color: rgb(31, 31, 186);
+    }
+    .tag{
+        color: #8d979d;
+        border: 2px solid #295c8f;
+        border-radius: 16px;
+        padding: 8px;
+        margin-right: 16px;
+    }
+}
+.btn{
+    border: none;
+    border-radius: 24px;
+    padding: 16px 24px;
+    margin: 24px;
+    font-size: 16px;
+    color: white;
+}
+.btn-edit{
+    background-color: #114c87;
+    &:hover{
+        background-color: #1276db;
+    }
+}
+.btn-delete{
+    background-color: rgb(221, 42, 42);
+    &:hover{
+        background-color: rgb(246, 4, 4);
+    }
+}
+.commentElement{
+    background-color: white;
+    color: #8d979d;
+    padding:24px;
+    margin: 24px 0;
+    border-left: 5px solid green;
+    border-radius: 16px;
+    h3{
+        padding-bottom:24px;
+        font-size: 20px;
+    }
+}
+.Add_post ,.edit_post{
+    display: flex;
+    flex-direction: column;
+    gap: 42px;
+    padding: 48px;
+    margin: 32px 0;
+    background-color: white;
+    border-radius: 32px;
+    box-shadow:  0 4px 6px rgba(0, 0, 0, 0.1);
+    .group_form{
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+    .form{
+        border-color:#aeb3bd;
+        border-radius: 16px;
+        padding: 24px;
+    }
+    label{
+        color: #3a5d81;
+        font-size: 24px;
+    }
+    
+    .submit{
+        background-color: rgb(145, 201, 145);
+        color: white;
+        border: none;
+        &:hover{
+            background-color: rgb(57, 225, 57);
+        }
+    }
+    
+}
+

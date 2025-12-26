@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>NeatNav</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Add Post:</h2>
+            <form id="add-post" class="Add_post">
+                <div class="group_form">
+                    <label for="addTitle">Add Title:</label>
+                    <input type="text" id="title" name="addTitle" placeholder="Add Title ..." class="form" required>
+                </div>
+                <div class="group_form">
+                    <label for="addBody">Add Text:</label>
+                    <textarea name="addBody" id="addBody" rows="6" placeholder="Add Text ...." class="form" required></textarea>
+                </div>
+                <div class="group_form">
+                    <label for="userId">Add user:</label>
+                    <select name="userId" id="userId" class="form" required>
+                        <option value="">add user</option>
+                    </select>
+                </div>
+                <input type="submit" class="form submit" id="to-add" value="Save">
+            </form>
+        </section>
+    </main>
+    <script src="./assets/js/fetch.js"></script>
+    <script src="./assets/js/add.js"></script>
+</body>
+</html>

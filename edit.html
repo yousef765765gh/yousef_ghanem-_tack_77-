@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>NeatNav</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Edit Post :</h2>
+            <form id="edit_post" class="edit_post">
+                <div class="group_form">
+                    <label for="edit-title">Edit Title :</label>
+                    <input type="text" id="edit-title" name="title" class="form"required>
+                </div>
+                <div class="group_form">
+                    <label for="edit-body">Edit Text :</label>
+                    <textarea id="edit-body" name="body" rows="6" class="form" required></textarea>
+                </div>
+                <input type="submit" class="form submit" id="save_edite" value="Save Edit">
+            </form>
+            
+        </section>
+    </main>
+    <script src="./assets/js/fetch.js"></script>
+    <script src="./assets/js/edit.js"></script>
+</body>
+</html>
